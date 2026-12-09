@@ -1,0 +1,29 @@
+# OS cruft
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Editors
+.idea/
+.vscode/
+*.swp
+
+# Logs and local environment
+*.log
+.env
+.env.*
+
+# Dependencies - this skill ships prose only and has no dependencies, so this
+# only guards against a stray install
+node_modules/
+
+# Run artifacts. A development run belongs to its target: the ledger, matrix,
+# decision queue, findings, report and evidence go to the run workspace, never
+# into this repository. The workspace is .development-loop/ in the working
+# directory, or a system temp directory when .development-loop/ would fall
+# inside the artifact the run builds. The patterns below are not a naming
+# convention to follow: they are speculative globs that catch a stray in-tree run.
+.development-loop/
+development-loop-report-*.md
+development-loop-state.json
+*.findings.json
